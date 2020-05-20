@@ -1,4 +1,4 @@
-Decock Paper
+### Decock Paper
 Dean Decock (who put together the dataset) wrote an article about it for the Journal of Statistics Education.  There's a lot of useful information in it.  It's [here](http://jse.amstat.org/v19n3/decock.pdf).
 
 ### R Dataset
