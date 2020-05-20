@@ -1,4 +1,7 @@
-# High Level Project Overview
+## Useful Links
+Check out the useful links [here](https://github.com/simondyates/HousePrices/wiki/Useful-Links)
+
+## High Level Project Overview
 ### [Data Cleaning and Encoding](https://github.com/simondyates/HousePrices/wiki/Data-Cleaning-and-Encoding)
 * Type conversions
 * Handling missing values
