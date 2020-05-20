@@ -10,5 +10,7 @@ which is documented [here](https://cran.r-project.org/web/packages/AmesHousing/A
 
 ### Emails
 jno566@gmail.com
-simon.yates@gmail.com
+
 dantoledano08@gmail.com
+
+simon.yates@gmail.com
