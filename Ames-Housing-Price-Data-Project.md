@@ -34,6 +34,6 @@ _For each model family:_
 * Most predictive features / answers to other research questions
 * Challenges and Ideas for future work
 * Recommendations based on analysis (e.g. building a garage can add $Xk to value in these areas …; value of data to a realtor or seller)
-### [Presentation Rehearsal](https://github.com/simondyates/HousePrices/wiki/Presentation-Rehearsal)
+### [Presentation Preparation](https://github.com/simondyates/HousePrices/wiki/Presentation-Preparation)
 * Agreeing which speakers address which content
 * Rehearsal I and II
