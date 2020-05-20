@@ -9,7 +9,7 @@ R has a dataset (which includes the target values in what is our test dataset ..
 which is documented [here](https://cran.r-project.org/web/packages/AmesHousing/AmesHousing.pdf).  One helpful thing it does is properly declare the ordinal categorical variables. It also contains lat/long data for each house.
 
 ### Emails
-[Jake](https://github.com/JakeOkinow):\t jno566@gmail.com
+[Jake](https://github.com/JakeOkinow): jno566@gmail.com
 
 [Dan](https://github.com/DanTole): dantoledano08@gmail.com
 
