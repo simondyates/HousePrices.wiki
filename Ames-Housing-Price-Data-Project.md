@@ -1,5 +1,6 @@
 ## Useful Links
 Check out the useful links [here](https://github.com/simondyates/HousePrices/wiki/Useful-Links-and-Contact-Details)
+
 Also !!NEW!! check out the [collaboration best practices](https://github.com/simondyates/HousePrices/wiki/Project-Collaboration-Best-Practices).  These are my suggestions so feel free to push back if you don't like them ... or to add more.
 ## High Level Project Overview
 ### [Data Cleaning and Encoding](https://github.com/simondyates/HousePrices/wiki/Data-Cleaning-and-Encoding)
