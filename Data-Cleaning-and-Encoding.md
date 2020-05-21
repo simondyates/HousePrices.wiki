@@ -13,7 +13,7 @@ Let's use Dan's data_clean.ipynb as the primary file for this.
 * * for others I suggest we just fill with zeros
 
 ### Dummifying nominal variables
-* looks complete (but stresses need to filter the columns)
+* I think it's going to be easier to *not* dummify the nominal variables in the base files (e.g. train_cleaned.csv) but instead do the dummification on the fly when we're modeling.  The reason I think this is because it's going to be much harder to do things like selecting columns from the much wider dataset that results from dummification. (e.g. if we want to drop the Neighborhood feature we need to drop 27 columns ...)  Also, thanks to pd.get_dummies() it's super easy to do the dummification when you need it.
 ### Encoding ordinal variables
 * looks good except I'm not sure about -1 for NA in the cases where the .txt file specifically identifies NA as meaning None.  Wouldn't 0 be better for these?
 ('Alley', 'BsmtQual', 'BsmtCond', 'BsmtExposure', 
