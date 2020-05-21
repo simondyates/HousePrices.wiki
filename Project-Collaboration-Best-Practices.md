@@ -7,6 +7,7 @@
 ## Jupyter Notebooks
 You might get the following error:
 `unreadable notebook jsonerror notebook does not appear to be json`
+
 What has probably happened is the following
 * somebody else on the team has opened your notebook and calc'd it a few times
 * at some point they pressed 'Save and Checkpoint'
