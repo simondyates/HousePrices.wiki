@@ -1,6 +1,5 @@
 Let's use data_clean.ipynb as the primary file for this.
-### Type conversions
-(_Discussion/Decisions goes here_)
+
 ### Handling missing values
 * LotFrontage: median of neighborhood
 * drop 'quasi-missing' columns: PoolQC, MiscFeature, Alley
