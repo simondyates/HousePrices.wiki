@@ -16,3 +16,5 @@ What has probably happened is the following
 * git will then go into the file and insert conflict resolution markers.  This makes the file unopenable in jupyter notebook
 * this can be fixed by opening the ipynb in an editor and removing the git markers.  **It's a bit laborious**
 * please if you're going to look at somebody else's ipynb *make sure you don't commit 'changes' to git*
+
+My other suggestion would be: jupyter notebook isn't really a good environment for writing Python.  I recommend [PyCharm Community](https://www.jetbrains.com/pycharm/download/#section=mac)
