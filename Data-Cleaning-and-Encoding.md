@@ -1,4 +1,4 @@
-Let's use data_clean.ipynb as the primary file for this.
+Let's use Dan's data_clean.ipynb as the primary file for this.
 
 ### Handling missing values
 * LotFrontage: median of neighborhood
