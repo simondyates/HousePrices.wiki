@@ -4,14 +4,13 @@ Let's use data_clean.ipynb as the primary file for this.
 * LotFrontage: median of neighborhood
 * drop 'quasi-missing' columns: PoolQC, MiscFeature, Alley
 * still have 8 missing in MasVnrArea and 81 in GarageYrBlt 81
+* * I notice that the 8 missing in MasVnrArea correspond to NAs in MasVnrTyp so I suggest filling with 0s
 
-** I notice that the 8 missing in MasVnrArea correspond to NAs in MasVnrTyp so I suggest filling with 0s
-
-** I suspect that GarageYrBlt missings mean no garage.  Pragmatically I think it might be good to default these to the year the house was built ('YearBuilt') rather than 0 to avoid creating a very wide range for the values
+* * I suspect that GarageYrBlt missings mean no garage.  Pragmatically I think it might be good to default these to the year the house was built ('YearBuilt') rather than 0 to avoid creating a very wide range for the values
 * It doesn't look like the full clean got done on the test set.  'PoolQC', 'MiscFeature' and 'Alley' all show up and LotFrontage has NaNs.
 * Other cols with NaN in the test set are: MSZoning 4, Exterior1st 1, Exterior2nd 1, MasVnrType 16, MasVnrArea 15, BsmtFinSF1 1, BsmtFinSF2 1, BsmtUnfSF 1, TotalBsmtSF 1, BsmtFullBath 2, BsmtHalfBath 2, GarageType 76, GarageYrBlt 78, GarageCars 1, GarageArea 1, SaleType 1
-** for ones which we handle in train, clearly we handle the same way here
-** for others I suggest we just fill with zeros
+* * for ones which we handle in train, clearly we handle the same way here
+* * for others I suggest we just fill with zeros
 
 ### Dummifying nominal variables
 * looks complete (but stresses need to filter the columns)
