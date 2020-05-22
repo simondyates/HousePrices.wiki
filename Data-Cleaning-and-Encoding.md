@@ -21,3 +21,4 @@ Let's use Dan's data_clean.ipynb as the primary file for this.
          'GarageFinish', 'GarageQual', 'GarageCond', 'PoolQC', 
          'Fence', 'MiscFeature')
 ### Decision on how to split into in/out of sample
+* there is some 'nearness' in the way the data's ordered.  I got better OOS results by shuffling the whole dataframe before doing anything else
